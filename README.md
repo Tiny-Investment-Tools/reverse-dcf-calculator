@@ -17,6 +17,12 @@ exactly what you ran.
 
 - `web/index.html`, `web/app.js`, `web/app.css`: the whole calculator. Plain
   HTML, CSS and JavaScript, no framework, no libraries, no build step.
+- `web/touches.js`, `web/touches.css`: small touches shared by every Tiny
+  Investment Tools calculator: reading numbers typed as 1.2bn, $62k or
+  0.2 + 0.75, arrow-key nudges, copying the answer, and footnotes from
+  market history that turn up when your numbers match a famous moment.
+  The same files are copied into each calculator's repo; change them in one,
+  copy them to all.
 
 ## How it's published
 
