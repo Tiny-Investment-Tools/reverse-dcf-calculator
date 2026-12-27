@@ -1,6 +1,6 @@
 # Reverse DCF Calculator
 
-Day 3 of [Tiny Investment Tools](https://tinyinvestmenttools.xyz/). Type in a
+Part of [Tiny Investment Tools](https://tinyinvestmenttools.xyz/). Type in a
 share price and free cash flow, and see how fast the market expects the company
 to grow.
 
