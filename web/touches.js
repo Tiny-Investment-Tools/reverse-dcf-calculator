@@ -125,7 +125,7 @@
     try { n = Object.keys(JSON.parse(localStorage.getItem(store) || "{}")).length; } catch (e) { return; }
     if (!n) return;
     el.hidden = false;
-    el.textContent = n >= total ? "You found all " + total + " footnotes. JPMorgan should probably hire you instead."
+    el.textContent = n >= total ? "You found all " + total + " footnotes. JPMorgan should probably hire you."
                                 : "Footnotes found: " + Math.min(n, total) + " of " + total + ".";
   }
 
@@ -142,7 +142,7 @@
   // The same replies on every calculator, plus each one's own.
   var WORDS = [
     { key: "tulip", re: /tulip/, say: "Tulip bulbs aren’t accepted here. (Holland, February 1637.) Type a number instead." },
-    { key: "jamie", re: /jpm|jpmorgan|dimon|jamie/, say: "Jamie? If that’s really you, there’s a job application on the <a href=\"../../index.html\">home page</a>. Otherwise, a number please." },
+    { key: "jamie", re: /jpm|jpmorgan|dimon|jamie/, say: "Jamie? If that’s really you, lovely fortress balance sheet. This box only needs a number, though." },
     { key: "buffett", re: /buffett|berkshire|omaha/, say: "Rule No. 1 still applies. Type a number." },
     { key: "stonks", re: /stonk|yolo|to the moon|diamond ?hands/, say: "Stonks only go up, apparently. This box only takes numbers." }
   ];
